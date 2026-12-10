@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:swift_for_ios_development}",
+            "name": "Debug swift_for_ios_development",
+            "target": "swift_for_ios_development",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug swift_for_ios_development"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:swift_for_ios_development}",
+            "name": "Release swift_for_ios_development",
+            "target": "swift_for_ios_development",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release swift_for_ios_development"
+        }
+    ]
+}
