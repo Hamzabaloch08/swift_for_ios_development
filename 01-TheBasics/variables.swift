@@ -1,5 +1,5 @@
-let maxLives = 3  //Immutable Constants
-var score = 0  //Mutable Variables
+let maxLives: Int = 3  
+var score: Int  = 0  
 
 print(maxLives)
 print(score)
